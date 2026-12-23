@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#05070d">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Signals · Moonlight Protocol</title>
+<link rel="icon" href="assets/moon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="notifications" class="loading">
+<div id="shell"></div>
+<main id="view" class="view">
+<header class="page-head"><div><p class="eyebrow">Secret notifications</p><h1>Signals</h1><p class="muted">Coded messages only you can read.</p></div></header>
+<div class="tabs" id="tabs"><button data-tab="feed">Feed</button><button data-tab="alerts">Browser alerts</button><button data-tab="library">Template library (200)</button></div>
+<section id="tab-feed"><div class="row" style="margin-bottom:12px"><button class="btn sm" id="readAll" hidden>Mark all read</button></div><div class="stack" id="feed"></div></section>
+<section id="tab-alerts" hidden><div class="card" id="alerts"></div></section>
+<section id="tab-library" hidden><div class="row" style="margin-bottom:14px"><div id="themePick" style="min-width:220px"></div><div id="catPick"></div></div><div id="lib"></div></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/content.js"></script>
+<script src="js/cycle.js"></script>
+<script src="js/app.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/notifications.js"></script>
+</body>
+</html>

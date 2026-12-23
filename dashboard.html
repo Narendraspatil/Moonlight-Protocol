@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#05070d">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://*.supabase.co; connect-src 'self' https://*.supabase.co wss://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Dashboard · Moonlight Protocol</title>
+<link rel="icon" href="assets/moon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="dashboard" class="loading">
+<div id="shell"></div>
+<main id="view" class="view">
+<header class="page-head"><div><p class="eyebrow">Mission Control</p><h1><span id="greet">Today</span></h1><p class="muted"><span id="subline"></span></p></div><div class="head-actions" id="head-actions"></div></header>
+<section class="grid hero"><article class="card" id="phaseCard"></article><article class="card" id="intelCard"></article></section>
+<section class="card" id="timelineCard"></section>
+<section class="grid cols-2"><article class="card" id="missionsCard"></article><article class="card" id="remindersCard"></article></section>
+<section class="grid cols-3"><article class="card" id="upcomingCard"></article><article class="card" id="memoryCard"></article><article class="card" id="lessonCard"></article></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/content.js"></script>
+<script src="js/cycle.js"></script>
+<script src="js/app.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
